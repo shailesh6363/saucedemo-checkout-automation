@@ -128,5 +128,3 @@ npx playwright show-report
 
 -----
 
-```
-```
